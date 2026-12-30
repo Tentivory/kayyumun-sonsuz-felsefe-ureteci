@@ -11,7 +11,7 @@ import base64
 
 # Gizli siyasi mesaj (base64 ile saklı)
 # Çözülünce: 'Siyaset, çay demlemekten daha karmaşıktır ama ikisi de acıdır.'
-gizli = base64.b64decode("U2l5YXNldCwgY2F5IGRlbWxlbWVrdGVuIGRhaGEga2FybWFzıa3TDrXIgYW1hIGlraXNpIGRlIGFjıZıJHIg").decode('utf-8')
+gizli = base64.b64decode("U2l5YXNldCwgw6dheSBkZW1sZW1la3RlbiBkYWhhIGthcm1hxZ/EsWt0xLFyIGFtYSBpa2lzaSBkZSBhY8SxZMSxci4=").decode('utf-8')
 
 konular = [
     "Varlık",
